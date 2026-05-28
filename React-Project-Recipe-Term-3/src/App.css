@@ -1,0 +1,17 @@
+.recipes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  list-style-type: none;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.empty-text {
+  color: #64706a;
+  margin-top: 24px;
+}

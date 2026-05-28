@@ -1,0 +1,16 @@
+.tab-button {
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid #d4d0c2;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #41504a;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.active-tab {
+  border-color: #0f766e;
+  color: #ffffff;
+  background: #0f766e;
+}

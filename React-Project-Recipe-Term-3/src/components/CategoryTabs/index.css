@@ -1,0 +1,7 @@
+.tabs-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  list-style-type: none;
+  padding: 22px 0;
+}

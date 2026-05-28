@@ -1,0 +1,21 @@
+{
+  "homepage": "https://Invy4.github.io/Recipe-Nest",
+  "name": "recipe-nest",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router": "latest",
+    "js-cookie": "latest",
+    "react-icons": "latest",
+    "react-spinners": "latest"
+  },
+  "devDependencies": {}
+}

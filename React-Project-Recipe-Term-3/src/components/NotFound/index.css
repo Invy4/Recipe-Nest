@@ -1,0 +1,29 @@
+.not-found-page {
+  height: 80vh;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 16px;
+  padding: 30px;
+  text-align: center;
+  background: #fffdf7;
+}
+
+.not-found-image {
+  width: min(600px, 90vw);
+}
+
+.not-found-page h1 {
+  margin: 0;
+}
+
+.not-found-link {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 16px;
+  border-radius: 6px;
+  color: #ffffff;
+  background: #0f766e;
+  font-weight: 800;
+}
